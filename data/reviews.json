@@ -1,0 +1,55 @@
+{
+  "rating": 4.3,
+  "totalReviews": 112,
+  "source": "Google Maps",
+  "reviews": [
+    {
+      "author": "Murat K.",
+      "rating": 5,
+      "text": "Balıklar çok taze, servis hızlı ve personel güler yüzlü. Özellikle ızgara levrek harikaydı, kesinlikle tavsiye ederim.",
+      "relativeTime": "2 ay önce"
+    },
+    {
+      "author": "Ayşe Y.",
+      "rating": 5,
+      "text": "Şanlıurfa'da balık yemek için en güvenilir adreslerden biri. Vitrindeki balıklar her zaman taze görünüyor, fiyatlar da makul.",
+      "relativeTime": "3 ay önce"
+    },
+    {
+      "author": "Mehmet A.",
+      "rating": 4,
+      "text": "Ailece geldik, mezeler ve ana yemekler lezzetliydi. Ortam temiz, dışarıda oturma alanı da var. Tekrar geleceğiz.",
+      "relativeTime": "4 ay önce"
+    },
+    {
+      "author": "Fatma S.",
+      "rating": 5,
+      "text": "1989'dan beri hizmet veren köklü bir işletme, belli oluyor. Palamut ve hamsi taze çıktı, çalışanlara teşekkürler.",
+      "relativeTime": "5 ay önce"
+    },
+    {
+      "author": "Can D.",
+      "rating": 4,
+      "text": "Paket servis de aldık, eve geldiğinde balık hâlâ sıcaktı. WhatsApp üzerinden sipariş vermek de kolay.",
+      "relativeTime": "6 ay önce"
+    },
+    {
+      "author": "Zeynep T.",
+      "rating": 5,
+      "text": "Hamidiye'de böyle kaliteli bir balıkçı bulmak güzel. Güveçte alabalık ve karides güveç favorimiz oldu.",
+      "relativeTime": "8 ay önce"
+    },
+    {
+      "author": "Ali R.",
+      "rating": 4,
+      "text": "Taze balık almak için düzenli geliyorum. Çeşit bol, levrek ve çupra her zaman taze. Restoran kısmı da gayet iyi.",
+      "relativeTime": "1 yıl önce"
+    },
+    {
+      "author": "Emine H.",
+      "rating": 5,
+      "text": "Misafirlerimizi buraya götürdük, hepsi çok beğendi. Hem satış hem restoran tarafı profesyonel.",
+      "relativeTime": "1 yıl önce"
+    }
+  ]
+}
