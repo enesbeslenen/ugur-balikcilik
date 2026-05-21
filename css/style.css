@@ -1,4 +1,4 @@
-/* Uğur Balıkçılık — white & navy theme */
+/* Uğur Balık — white & navy theme */
 :root {
   --navy: #1a3a8a;
   --navy-dark: #0f2660;
@@ -209,6 +209,24 @@ html.is-topbar-hidden {
 .logo img {
   border-radius: 50%;
   object-fit: cover;
+}
+
+.logo__fish {
+  flex-shrink: 0;
+  color: var(--navy);
+  transition: transform 0.3s ease;
+}
+
+.logo:hover .logo__fish {
+  transform: translateX(3px);
+}
+
+.header.scrolled .logo__fish {
+  color: var(--navy);
+}
+
+.footer .logo__fish {
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .logo__text {
@@ -1353,6 +1371,87 @@ html.is-topbar-hidden {
 
 .social-links--footer-bottom span {
   color: rgba(255, 255, 255, 0.35);
+}
+
+/* Developer credit strip */
+.dev-credit {
+  background: #080808;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1.1rem 0;
+  position: relative;
+}
+
+.dev-credit::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(168, 196, 255, 0.35), transparent);
+}
+
+.dev-credit__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.dev-credit__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.dev-credit__label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(168, 196, 255, 0.6);
+}
+
+.dev-credit p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.38);
+  letter-spacing: 0.01em;
+}
+
+.dev-credit p strong {
+  color: rgba(255, 255, 255, 0.72);
+  font-weight: 600;
+}
+
+.dev-credit__github {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.38);
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  transition: all 0.22s ease;
+  white-space: nowrap;
+}
+
+.dev-credit__github:hover {
+  color: rgba(255, 255, 255, 0.9);
+  border-color: rgba(168, 196, 255, 0.4);
+  background: rgba(168, 196, 255, 0.07);
+}
+
+@media (max-width: 600px) {
+  .dev-credit__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
 }
 
 /* FAB */

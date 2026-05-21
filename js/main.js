@@ -8,12 +8,12 @@
   const contactForm = document.getElementById("contactForm");
   const galleryGrid = document.getElementById("galleryGrid");
 
-  const WHATSAPP = "905423084440";
+  const WHATSAPP = "905466581329";
 
   const galleryItems = [
     {
       src: "assets/magaza.jpg",
-      alt: "Uğur Balıkçılık dış cephe — Şanlıurfa taze balık vitrini ve balık restoranı",
+      alt: "Uğur Balık dış cephe — Şanlıurfa taze balık vitrini ve balık restoranı",
       caption: "Mağazamız — dış cephe",
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       src: "assets/menu2.jpg",
-      alt: "Uğur Balıkçılık ızgara balık çeşitleri — kömür ateşinde taze balık",
+      alt: "Uğur Balık ızgara balık çeşitleri — kömür ateşinde taze balık",
       caption: "Izgara balık çeşitleri",
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       src: "assets/menu4.jpg",
-      alt: "Uğur Balıkçılık ızgara balık tabağı — salata ve limon ile servis",
+      alt: "Uğur Balık ızgara balık tabağı — salata ve limon ile servis",
       caption: "Izgara balık tabağı",
     },
   ];
